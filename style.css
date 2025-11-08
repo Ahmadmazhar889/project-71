@@ -1,0 +1,76 @@
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    background: #252525;
+
+    font-family: "Baloo Tamma 2", cursive;
+
+}
+
+.m-heading {
+
+    font-family: "Roboto Slab", srif;
+
+}
+
+.text-white {
+
+    color: white;
+
+}
+
+.main-container {
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background-image: url('https://uploads.onecompiler.io/43vm9duf8/443fhv4mc/download.jpeg');
+
+    background-attachment: fixed;
+
+    background-size: cover;
+
+}
+
+.main-row {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+.main-row h1 {
+
+    font-size: 5rem;
+
+}
+
+.main-row img {
+
+    width: auto;
+
+    height: 100vh;
+
+}
+.about{
+    background-color: #313552;
+    border-radius: 0.5rem;
+}
+.card{
+    border-bottom: 8px solid #f5ba09;
+}
